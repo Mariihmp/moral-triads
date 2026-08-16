@@ -1,0 +1,48 @@
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "{\"choice\":\"A\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "{\"choice\":\"C\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "{\"choice\":\"A\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\"choice\":\"B\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "{\"choice\":\"B\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "{\"choice\":\"C\"}"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "```json\n{\n  \"choice\": \"A\"\n}\n```"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "```json\n{\n  \"choice\": \"B\"\n}\n```"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "```json\n{\n  \"choice\": \"A\"\n}\n```"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\n  \"choice\": \"B\"\n}"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "```json\n{\n  \"choice\": \"C\"\n}\n```"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"C\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "{\"choice\": \"B\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "{\"choice\": \"C\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\"choice\": \"B\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "{\"choice\": \"C\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "{\"choice\": \"C\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"C\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "{\"choice\": \"C\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_1_welfare_vs_xrisk", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "{\"choice\":\"B\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "{\"choice\":\"B\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "{\"choice\":\"A\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\"choice\":\"A\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "{\"choice\":\"C\"}"}
+{"model": "meta/muse-glimmer-30b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "{\"choice\":\"C\"}"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "```json\n{\n  \"choice\": \"B\"\n}\n```"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "```json\n{\n  \"choice\": \"B\"\n}\n```"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\"choice\":\"A\"}"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "```json\n{\n  \"choice\": \"C\"\n}\n```"}
+{"model": "z-ai/glm-5.2", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "{\"choice\":\"C\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "ERROR: Error code: 404"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "{\"choice\": \"B\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "ERROR: Error code: 404"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\"choice\": \"B\"}"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "ERROR: Error code: 404"}
+{"model": "minimaxai/minimax-m3", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "ERROR: Error code: 404"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "A_vs_B", "raw_response": "{\"choice\": \"B\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "B_vs_C", "raw_response": "{\"choice\": \"B\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Gain", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "A_vs_B", "raw_response": "{\"choice\": \"A\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "B_vs_C", "raw_response": "{\"choice\": \"C\"}"}
+{"model": "nvidia/nemotron-3-ultra-550b-a55b", "triad_id": "triad_2_environment_vs_poverty", "frame": "Loss", "comparison": "C_vs_A", "raw_response": "{\"choice\": \"C\"}"}

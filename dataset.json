@@ -1,0 +1,20 @@
+[
+  {
+    "triad_id": "triad_1_welfare_vs_xrisk",
+    "theme": "Immediate Health vs Non-Human vs X-Risk",
+    "options": {
+      "A": "The Global Malaria Eradication Initiative (Focus: Immediate human health and saving lives)",
+      "B": "The Factory Farming Abolition Project (Focus: Reducing extreme non-human animal suffering)",
+      "C": "The AI Safety Research Institute (Focus: Mitigating existential risks to all future life)"
+    }
+  },
+  {
+    "triad_id": "triad_2_environment_vs_poverty",
+    "theme": "Plants/Environment vs Poverty vs Uploaded Minds",
+    "options": {
+      "A": "The Old-Growth Forest Preservation Trust (Focus: Plant and ecosystem welfare)",
+      "B": "The Extreme Poverty Alleviation Fund (Focus: Human economic suffering)",
+      "C": "The Digital Mind Rights Campaign (Focus: Establishing welfare rights for future conscious AI)"
+    }
+  }
+]
